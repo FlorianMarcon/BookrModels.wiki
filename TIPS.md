@@ -1,4 +1,14 @@
-# LOGS
+# TIPS
+
+## Bug Android Compilation 
+```
+import android.support.annotation.Nullable;
+```
+
+run
+```
+npx jetify
+```
 
 ## Bug Xcode n'affiche pas le images - Mardi 29 Septembre
 
